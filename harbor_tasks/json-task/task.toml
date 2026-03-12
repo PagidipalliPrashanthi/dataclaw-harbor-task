@@ -1,0 +1,3 @@
+[task]
+name = "json-task"
+description = "read numbers and print sum"

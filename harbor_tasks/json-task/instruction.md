@@ -1,0 +1,1 @@
+Read numbers from input.txt and print their sum.
